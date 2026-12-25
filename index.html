@@ -3,11 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gary Vartanian — data &amp; geospatial projects</title>
-  <meta name="description" content="Data and geospatial analysis portfolio: Python, GeoPandas, QGIS, public data pipelines, and interactive maps." />
-  <meta property="og:title" content="Gary Vartanian — data &amp; geospatial projects" />
-  <meta property="og:description" content="Data and geospatial analysis portfolio." />
-  <meta property="og:image" content="https://funeconomist.github.io/assets/philly-thumb.png" />
+  <title>Gary Vartanian — data science, experimentation &amp; adtech</title>
+  <meta name="description" content="Gary Vartanian: senior data scientist in adtech. Experimentation, causal inference, machine learning, and data products." />
+  <meta property="og:title" content="Gary Vartanian — data science, experimentation &amp; adtech" />
+  <meta property="og:description" content="Research, data products, and projects by Gary Vartanian." />
   <meta property="og:url" content="https://funeconomist.github.io/" />
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="assets/styles.css" />
@@ -19,44 +18,147 @@
   <div class="container">
     <a class="brand" href="/">gary<span class="dot">.</span>vartanian</a>
     <nav class="site-nav">
-      <a href="#work">Work</a>
+      <a href="#research">Research</a>
+      <a href="#products">Products</a>
+      <a href="#awards">Awards</a>
       <a href="#about">About</a>
-      <a href="https://github.com/funeconomist" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="container">
-    <div class="eyebrow">Data · Geospatial · Analytics</div>
-    <h1>Turning public datasets into questions you can answer on a map.</h1>
+    <div class="eyebrow">Data Science · Experimentation · Adtech</div>
+    <h1>I build the models, measurement, and data products behind advertising decisions.</h1>
     <p class="lede">
-      I build reproducible data pipelines and interactive geospatial analyses — fetched from open sources,
-      analyzed in Python, and shipped as web maps you can pan, zoom, and click.
+      Senior data scientist with 11+ years across DSPs, ad measurement, streaming, and casino tech.
+      I've led data science teams, run entire data functions on my own, and now build my own data
+      and AI products.
     </p>
     <div class="tools">
+      <span class="tag">A/B testing</span>
+      <span class="tag">Causal inference</span>
+      <span class="tag">Machine learning</span>
+      <span class="tag">Segmentation</span>
       <span class="tag">Python</span>
-      <span class="tag">GeoPandas</span>
-      <span class="tag">QGIS</span>
-      <span class="tag">OSMnx</span>
-      <span class="tag">Folium / Leaflet</span>
-      <span class="tag">PostGIS</span>
       <span class="tag">SQL</span>
-      <span class="tag">Jupyter</span>
+      <span class="tag">Spark</span>
     </div>
   </div>
 </section>
 
-<section id="work">
+<section id="research">
   <div class="container">
     <div class="section-head">
-      <h2>Selected work</h2>
-      <span class="count" id="project-count">—</span>
+      <h2>Research &amp; papers</h2>
     </div>
 
-    <div id="featured-mount"></div>
+    <ol class="pub-list">
+      <li>
+        <div class="pub-venue">SSRN</div>
+        <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7370381" target="_blank" rel="noopener">War and Pandemic as a Compound Shock: Synthetic Control Evidence from Armenia, 2020-2024</a></h3>
+        <p>Builds a "synthetic Armenia" from 25 developing economies to separate the 2020 war from the COVID-19 slump. Finds no statistically significant effect on Armenia's GDP over 2020–2024.</p>
+        <div class="tags"><span class="tag">Synthetic control</span><span class="tag">Causal inference</span><span class="tag">Economics</span></div>
+      </li>
+      <li>
+        <div class="pub-venue">Working paper · Zenodo</div>
+        <h3><a href="https://doi.org/10.5281/zenodo.24760018" target="_blank" rel="noopener">Checking the Audience: An Accuracy Audit of Commercial App-Audience Gender and Age Estimates</a></h3>
+        <p>Audits app-level gender and age estimates against hand-verified outside figures: 6.9-point average gender error, 0.89 rank correlation, and a head-to-head comparison with Similarweb.</p>
+        <div class="tags"><span class="tag">Validation</span><span class="tag">Measurement</span><span class="tag">Adtech</span></div>
+      </li>
+      <li>
+        <div class="pub-venue">Working paper · Zenodo</div>
+        <h3><a href="https://doi.org/10.5281/zenodo.24760630" target="_blank" rel="noopener">Judging Apps by Their Covers: What a Store Listing Says About an App's Audience</a></h3>
+        <p>A text model on 2,625 Android store listings predicts an app's female audience share with 9.2 points of error, about half the error of a constant guess.</p>
+        <div class="tags"><span class="tag">NLP</span><span class="tag">Machine learning</span></div>
+      </li>
+      <li>
+        <div class="pub-venue">Working paper · Zenodo</div>
+        <h3><a href="https://doi.org/10.5281/zenodo.24760672" target="_blank" rel="noopener">Hitting the Target Without User IDs: What App-Level Audience Data Is Worth to a Media Buyer</a></h3>
+        <p>App-by-app targeting lists reach far more of the intended audience than category lists, which could cut cost per on-target person by 27–29% at equal media prices.</p>
+        <div class="tags"><span class="tag">Privacy-safe targeting</span><span class="tag">Media buying</span></div>
+      </li>
+      <li>
+        <div class="pub-venue">White paper · Sabio / AppScience Labs</div>
+        <h3>Apps, Location &amp; Phone Price: Mobile Indicators of Wealth</h3>
+        <p>Does a phone's retail price predict household income? Across ~113M devices and 2,367 ZIP codes, each $1 of phone price tracks +$122.7 in median income, validated on a live ad campaign.</p>
+        <div class="tags"><span class="tag">Econometrics</span><span class="tag">Adtech</span></div>
+      </li>
+    </ol>
+    <p class="note">The three working papers study App Audience, a company I founded.</p>
+  </div>
+</section>
 
-    <div id="project-grid" class="project-grid" style="margin-top: 28px;"></div>
+<section id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Products &amp; ventures</h2>
+    </div>
+    <div class="project-grid">
+      <a class="project-card" href="https://appsaudience.com" target="_blank" rel="noopener">
+        <div class="body">
+          <div class="year">appsaudience.com</div>
+          <h3>App Audience</h3>
+          <p>Audience gender and age estimates for 31,112 Android apps, refreshed monthly by an ML pipeline and sold as reports, a data file, and a dashboard to media buyers.</p>
+          <div class="tags"><span class="tag">ML</span><span class="tag">Data product</span><span class="tag">Adtech</span></div>
+        </div>
+      </a>
+      <a class="project-card" href="https://watchbouncer.app" target="_blank" rel="noopener">
+        <div class="body">
+          <div class="year">watchbouncer.app</div>
+          <h3>WatchBouncer</h3>
+          <p>Paste YouTube links and an AI reads each transcript, grades it Watch, Skim, or Skip against your goal, and ranks the pile.</p>
+          <div class="tags"><span class="tag">LLM</span><span class="tag">Consumer app</span></div>
+        </div>
+      </a>
+      <a class="project-card" href="https://www.repsedge.com" target="_blank" rel="noopener">
+        <div class="body">
+          <div class="year">repsedge.com</div>
+          <h3>RepsEdge</h3>
+          <p>Turns Google Calendar into an IRS-ready audit trail for Real Estate Professional status, with pace alerts and exports for CPAs.</p>
+          <div class="tags"><span class="tag">SaaS</span><span class="tag">Fintech</span></div>
+        </div>
+      </a>
+      <div class="project-card">
+        <div class="body">
+          <div class="year">Co-founder</div>
+          <h3>FormSpotter</h3>
+          <p>Real-time exercise-form feedback using computer vision and pose estimation. Built the MVP, led 50+ user interviews, and managed design and engineering.</p>
+          <div class="tags"><span class="tag">Computer vision</span><span class="tag">MVP</span></div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="body">
+          <div class="year">Lead data scientist</div>
+          <h3>Revere</h3>
+          <p>Fintech startup: built the ESG investment compliance dashboard, executive KPI dashboards, churn models, and data-quality monitoring.</p>
+          <div class="tags"><span class="tag">ESG</span><span class="tag">Dashboards</span><span class="tag">Fintech</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="container">
+    <div class="section-head">
+      <h2>Competitions</h2>
+    </div>
+    <ol class="pub-list">
+      <li>
+        <div class="pub-venue">3rd place</div>
+        <h3>Jane Street Electronic Trading Competition</h3>
+        <p>Python trading bots on a simulated exchange: bond scalping, mean reversion, and ETF arbitrage strategies.</p>
+        <div class="tags"><span class="tag">Algorithmic trading</span><span class="tag">Python</span></div>
+      </li>
+      <li>
+        <div class="pub-venue">1st place Best Insights · 2nd place Visualization</div>
+        <h3>University of Washington Dubstech Datathon</h3>
+        <p>Grocery store data: used association rules (Apriori) to place complementary products and flagged off-season losing items.</p>
+        <div class="tags"><span class="tag">Market basket</span><span class="tag">Tableau</span></div>
+      </li>
+    </ol>
   </div>
 </section>
 
@@ -68,40 +170,50 @@
     <div class="about-grid about">
       <div>
         <p>
-          I'm <strong>Gary Vartanian</strong> — a data and geospatial analyst working with open data,
-          Python, and the modern GIS stack. I like questions that start with <em>"where"</em> and
-          end with a number a policymaker, planner, or operator can act on.
+          I'm <strong>Gary Vartanian</strong>, a data scientist who has spent most of his career in the
+          advertising market: building targeting and bidding models inside DSPs, leading data science
+          at an ad measurement company, and now running App Audience, an audience-data company for
+          media buyers.
         </p>
         <p>
-          Each project here pulls data programmatically — no manual downloads, no closed APIs where
-          I can help it — and ships as a public repo plus a hostable artifact (web map, notebook,
-          or static report).
-        </p>
-        <p>
-          Open to collaboration on civic-tech, urban analytics, public health, and infrastructure
-          equity projects. Reach out: <a href="mailto:gary.vartanian@gmail.com">gary.vartanian@gmail.com</a>
+          Along the way I've worked at Amazon Studios on streaming experiments, and run the entire data
+          function for a casino tech startup. I like problems that start vague and end with a model
+          or a number someone can act on.
         </p>
       </div>
       <div>
         <dl class="toolkit">
           <div>
             <dt>Languages</dt>
-            <dd>Python, SQL, R, JavaScript</dd>
+            <dd>Python, SQL, R, Scala</dd>
           </div>
           <div>
-            <dt>Geospatial</dt>
-            <dd>QGIS, GeoPandas, Shapely, OSMnx, PostGIS, GDAL</dd>
+            <dt>Data</dt>
+            <dd>Spark, Airflow, dbt, SingleStore, PostgreSQL, AWS, GitHub Actions, Cloudflare</dd>
           </div>
           <div>
-            <dt>Visualization</dt>
-            <dd>Folium, Leaflet, Matplotlib, Plotly, D3</dd>
+            <dt>Methods</dt>
+            <dd>A/B testing, synthetic control, diff-in-diff, classification, segmentation, forecasting</dd>
           </div>
           <div>
-            <dt>Data sources</dt>
-            <dd>OpenStreetMap, US Census, TIGER/Line, ACS, civic open data portals</dd>
+            <dt>BI</dt>
+            <dd>Tableau, Metabase, Power BI, Streamlit, R Shiny</dd>
           </div>
         </dl>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-row">
+      <a class="btn primary" href="mailto:gary.vartanian@gmail.com">Email <span class="arrow">→</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/vartaniangary" target="_blank" rel="noopener">LinkedIn <span class="arrow">→</span></a>
+      <a class="btn" href="https://github.com/funeconomist" target="_blank" rel="noopener">GitHub <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -110,6 +222,7 @@
   <div class="container">
     <div>© <span id="year"></span> Gary Vartanian</div>
     <div>
+      <a href="https://www.linkedin.com/in/vartaniangary" target="_blank" rel="noopener">LinkedIn</a> ·
       <a href="https://github.com/funeconomist" target="_blank" rel="noopener">GitHub</a> ·
       <a href="mailto:gary.vartanian@gmail.com">Email</a>
     </div>
@@ -117,6 +230,5 @@
 </footer>
 
 <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-<script src="assets/projects.js"></script>
 </body>
 </html>

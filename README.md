@@ -1,6 +1,6 @@
 # funeconomist.github.io
 
-Personal portfolio site for [Gary Vartanian](https://funeconomist.github.io/) — data & geospatial analysis projects.
+Personal site for [Gary Vartanian](https://funeconomist.github.io/): research, data products, and projects.
 
 **Live:** https://funeconomist.github.io/
 
@@ -28,7 +28,7 @@ Append an object to `assets/projects.json`. No code changes required.
 }
 ```
 
-The site is a single static page rendered by `assets/projects.js` at load time from `projects.json`. Designed so adding a project is a 30-second JSON edit.
+Research, Products, About, and Contact are plain HTML in `index.html`. The Projects section is rendered by `assets/projects.js` at load time from `projects.json`. Designed so adding a project is a 30-second JSON edit.
 
 ## Structure
 

@@ -62,17 +62,11 @@
     const res = await fetch("assets/projects.json", { cache: "no-cache" });
     const projects = await res.json();
 
-    const featured = projects.find(p => p.featured) || projects[0];
+    const featured = projects.find(p => p.featured);
     const others = projects.filter(p => p !== featured);
 
-    document.getElementById("featured-mount").innerHTML = featuredHtml(featured);
-
-    let gridHtml = others.map(cardHtml).join("");
-    // Pad with at least 2 empty slots so the grid never looks bare
-    const pad = Math.max(0, 2 - others.length);
-    gridHtml += Array(pad).fill(0).map(emptySlotHtml).join("");
-
-    document.getElementById("project-grid").innerHTML = gridHtml;
+    document.getElementById("featured-mount").innerHTML = featured ? featuredHtml(featured) : "";
+    document.getElementById("project-grid").innerHTML = others.map(cardHtml).join("");
     document.getElementById("project-count").textContent =
       `${projects.length} ${projects.length === 1 ? "project" : "projects"}`;
   } catch (err) {
